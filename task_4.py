@@ -5,7 +5,6 @@ GITHUB_API_URL = "https://api.github.com"
 HEADERS = {'Accept': 'application/vnd.github.v3+json'}
 
 while True:
-    print("\n--- GitHub API ---")
     print("1. Просмотр профиля пользователя")
     print("2. Получение всех репозиториев пользователя")
     print("3. Поиск репозиториев по названию")
@@ -84,4 +83,5 @@ while True:
 
     else:
         print("Некорректный выбор. Пожалуйста, попробуйте снова.")
+
 
