@@ -1,6 +1,6 @@
 import requests
 
-# Константы для GitHub API
+
 GITHUB_API_URL = "https://api.github.com"
 HEADERS = {'Accept': 'application/vnd.github.v3+json'}
 
@@ -84,3 +84,4 @@ while True:
 
     else:
         print("Некорректный выбор. Пожалуйста, попробуйте снова.")
+
