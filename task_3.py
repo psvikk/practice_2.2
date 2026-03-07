@@ -5,7 +5,7 @@ import json
 response = requests.get("https://www.cbr-xml-daily.ru/daily_json.js")
 currency_data = response.json()
 
-# Загрузка групп валют из файла, если он существует
+# Загрузка групп валют из файла
 try:
     with open('save.json', 'r', encoding='utf-8') as f:
         groups = json.load(f)
@@ -93,3 +93,4 @@ while True:
 
     else:
         print("Некорректный выбор. Пожалуйста, попробуйте снова.")
+
